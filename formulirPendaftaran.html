@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Pendaftaran</title>
+</head>
+
+<body style="background-color: lemonchiffon; font-weight: bold;">
+    <nav align="center" style="padding: 5px;">
+        <a href="formulirPendaftaran.html">Formulir Pendaftaran</a> |
+        <a href="tabelPeserta.html">Tabel Peserta</a>
+    </nav>
+    <hr>
+
+    <main>
+        <h2 align="center" style="color: pink;">Formulir Pendaftaran</h2>
+
+        <form>
+            <fieldset>
+                <legend style="color: pink;">Data Pribadi</legend>
+
+                <div style="background-color: #b0bcfd; padding: 2px;">
+                    <label for="nama">Nama:</label><br>
+                    <input type="text" id="nama"><br><br>
+
+                    <label for="jenisKelamin">Jenis Kelamin:</label><br>
+                    <input type="radio" id="jenisKelamin" value="Laki-Laki"> Laki-Laki
+                    <input type="radio" id="jenisKelamin" value="Perempuan"> Perempuan<br><br>
+
+                    <label for="agama">Agama:</label><br>
+                    <select id="agama">
+                        <optgroup label="Agama Mayoritas">
+                            <option value="islam">Islam</option>
+                            <option value="kristen">Kristen</option>
+                            <option value="katolik">Katolik</option>
+                        </optgroup>
+                        <optgroup label="Agama Lain">
+                            <option value="hindu">Hindu</option>
+                            <option value="budha">Budha</option>
+                        </optgroup>
+                    </select><br><br>
+
+                    <label for="tempattLahir">Tempat Lahir:</label><br>
+                    <input type="text" id="tempattLahir"><br><br>
+
+                    <label for="tglLahir">Tanggal Lahir:</label><br>
+                    <input type="date" id="tglLahir"><br><br>
+
+                    <label for="alamat">Alamat:</label><br>
+                    <textarea id="alamat" cols="30" rows="5"></textarea><br><br>
+                </div>
+            </fieldset><br>
+
+            <fieldset>
+                <legend style="color: pink;">Pendidikan</legend>
+
+                <div style="background-color: #fce1e1; padding: 2px;">
+                    <label>SD:</label><br>
+                    <input type="text">
+                    <label>Masuk</label>
+                    <input type="date">
+                    <label>Keluar</label>
+                    <input type="date"><br><br>
+
+                    <label>SMP:</label><br>
+                    <input type="text">
+                    <label>Masuk</label>
+                    <input type="date">
+                    <label>Keluar</label>
+                    <input type="date"><br><br>
+
+                    <label>SMA:</label><br>
+                    <input type="text">
+                    <label>Masuk</label>
+                    <input type="date">
+                    <label>Keluar</label>
+                    <input type="date"><br><br>
+                </div>
+            </fieldset><br>
+
+            <fieldset>
+                <legend style="color: pink;">Pelatihan</legend>
+
+                <div style="background-color: #b0bcfd; padding: 2px;">
+                    <label>Minat:</label><br>
+                    <input type="checkbox" value="html"> HTML
+                    <input type="checkbox" value="css"> CSS
+                    <input type="checkbox" value="js"> JavaScript
+                    <input type="checkbox" value="php"> PHP <br><br>
+
+                    <label>Kompetensi:</label><br>
+                    <input type="checkbox" value="html"> HTML
+                    <input type="checkbox" value="css"> CSS
+                    <input type="checkbox" value="js"> JavaScript
+                    <input type="checkbox" value="php"> PHP <br><br>
+                </div>
+            </fieldset><br>
+
+            <fieldset>
+                <legend style="color: pink;">Pilih Jurusan</legend>
+
+                <div style="background-color: #fce1e1; padding: 2px;">
+                    <select name="Jurusan">
+                        <optgroup label="Teknik">
+                            <option value="informatika">Teknik Informatika</option>
+                            <option value="elektro">Teknik Elektro</option>
+                            <option value="industri">Teknik Industri</option>
+                            <option value="sipil">Teknik Sipil</option>
+                        </optgroup>
+                        <optgroup label="Ekonomi">
+                            <option value="akuntansi">Akuntansi</option>
+                            <option value="manajemen">Manajemen</option>
+                            <option value="perbankan">Perbankan</option>
+                            <option value="bisnis">Bisnis Digital</option>
+                        </optgroup>
+                    </select><br>
+                </div>
+            </fieldset><br>
+
+            <button type="submit">
+                <a href="tabelPeserta.html">Submit</a>
+            </button>
+            <button type="reset">Reset</button>
+        </form>
+    </main>
+</body>
+
+</html>

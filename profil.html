@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Profil Peserta</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" />
+</head>
+
+<body>
+    <!-- NavBar -->
+    <nav class="shadow p-3 mb-5 navbar sticky-top navbar-expand-lg text-bg-primary navbar-dark bg-opacity-75">
+        <div class="container">
+            <div>
+                <a href="dataPeserta.html" class="navbar-brand">
+                    <i class="bi bi-person-fill"></i>
+                </a>
+            </div>
+            <span class="navbar-brand" href="#">Profil Peserta</span>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="formulirPendaftaran.html">Formulir Pendaftaran</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="tabelPeserta.html">Tabel Peserta</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Perkenalan -->
+    <section class="jumbotron jumbotron-fluid text-center py-3">
+        <img src="img/girl.png" width="200px" alt="Foto Saya" class="rounded mx-auto d-block p-3">
+        <div class="container">
+            <h1 class="display-4 fw-semibold" id="profil">Hi!</h1>
+            <p class="lead fw-semibold">My Name is Anggie, and I'm a participant of BBPVP Bekasi, Computer Engineering
+                Vocation.</p>
+            <p class="lead fs-6">Nama saya Anggie, saya adalah peserta BBPVP jurusan TIK di bagian Teknik Informatika.
+            </p>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="py-5" id="about">
+        <div class="container">
+            <div class="row text-center">
+                <div class="col">
+                    <h2>Tentang Saya</h2>
+                </div>
+            </div>
+            <!-- Membuat 2 kolom sama besar -->
+            <div class="row mt-5">
+                <div class="col text-center">Hello! Nama lengkap saya adalah <b>Anggie Dhiya Saffanah</b>. Saya adalah
+                    seorang
+                    Junior Web Developer dari Bekasi, Indonesia. Saya lahir di Baturaja pada tanggal 19 Juni 2007. Saya
+                    adalah seorang perempuan dan berasal dari latar belakang Muslim. Alamat saya saat ini adalah Jl.
+                    Kepodang V No.11, Kranji.
+
+                    <br><br>Saya lulus pada tahun 2025 dari SMK dengan jurusan Rekayasa Perangkat Lunak (Software
+                    Engineering). Saat ini, saya sedang melanjutkan pengembangan keterampilan di BBPVP (Balai Besar
+                    Pengembangan Vokasi dan Produktivitas), di mana saya memperdalam dan memperkuat pengetahuan saya
+                    dalam teknologi pengembangan web seperti HTML, CSS, JavaScript, PHP, dan Git.
+
+                    <br><br>Saya memiliki ketertarikan yang besar di bidang pengembangan web, terutama dalam menciptakan
+                    website yang responsif dan user-friendly, baik dari sisi front-end maupun back-end. Saya senang
+                    memecahkan masalah melalui kode dan terus mengeksplorasi teknologi baru untuk tetap mengikuti
+                    perkembangan tren di dunia web. Tujuan saya adalah untuk terus berkembang dan memberikan kontribusi
+                    dalam membangun solusi web yang modern dan efektif.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pendidikan -->
+    <section class="py-5" id="about">
+        <div class="container">
+            <div class="row text-center">
+                <div class="col">
+                    <h2>Pendidikan</h2>
+                </div>
+            </div>
+            <!-- Membuat 2 kolom sama besar -->
+            <div class="row mt-5">
+                <div class="col">
+                    <p class="fs-2">SD</p>
+                    <p>SDIT Insan Rabbani (2014 - 2019)</p>
+
+                    <p class="fs-2">SMP</p>
+                    <p>MTsN 24 Jakarta Timur (2019 - 2022)</p>
+
+                    <p class="fs-2">SMA</p>
+                    <p>SMK Teratai Putih Global 2 Bekasi (2022 - 2025)</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5" id="project">
+        <div class="container">
+            <div class="row text-center">
+                <div class="col">
+                    <h2>Minat dan Kompetensi</h2>
+                </div>
+            </div>
+
+            <!-- Cards -->
+            <div class="row mt-5 g-4 justify-content-center">
+                <!-- card 1 -->
+                <div class="col-md-4 d-flex justify-content-center">
+                    <div class="card" style="width: 18rem;">
+                        <img src="img/html.png" class="card-img-top p-2" alt="html"
+                            style="height: 180px; object-fit: contain;">
+                        <div class="card-body text-center">
+                            <p class="card-text">Mampu membuat struktur halaman menggunakan HTML.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- card 2 -->
+                <div class="col-md-4 d-flex justify-content-center">
+                    <div class="card" style="width: 18rem;">
+                        <img src="img/css.svg" class="card-img-top p-3" alt="css"
+                            style="height: 180px; object-fit: contain;">
+                        <div class="card-body text-center">
+                            <p class="card-text">Menguasai styling tampilan web dengan CSS.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- card 3 -->
+                <div class="col-md-4 d-flex justify-content-center">
+                    <div class="card" style="width: 18rem;">
+                        <img src="img/js.png" class="card-img-top p-2" alt="js"
+                            style="height: 180px; object-fit: contain;">
+                        <div class="card-body text-center">
+                            <p class="card-text">Mampu membuat interaktivitas dengan JavaScript.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Jurusan -->
+    <section class="py-5" id="about">
+        <div class="container">
+            <div class="row text-center">
+                <div class="col">
+                    <h2>Jurusan</h2>
+                </div>
+            </div>
+            <!-- Membuat 2 kolom sama besar -->
+            <div class="row mt-5">
+                <div class="col text-center">Saya memilih jurusan <b>Teknik Informatika</b>,
+                    sebuah bidang yang mempelajari dasar-dasar komputer, pemrograman, jaringan, serta pengembangan
+                    perangkat lunak.
+
+                    <br><br>Alasan saya memilih jurusan ini adalah karena saya memiliki minat yang besar dalam dunia
+                    teknologi, khususnya dalam pengembangan aplikasi dan website. Saya percaya bahwa Teknik Informatika
+                    dapat menjadi pintu masuk bagi saya untuk memahami lebih dalam tentang cara kerja sistem digital dan
+                    teknologi informasi yang berkembang pesat saat ini.
+
+                    <br><br>Dengan mengambil jurusan ini, saya berharap bisa mengembangkan keterampilan teknis, berpikir
+                    logis, dan menjadi pribadi yang siap bersaing di era digital.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="mt-5 footer text-bg-primary p-3 footer-dark bg-opacity-75" id="contact">
+        <div class="row">
+            <div class="container text-center">
+                <div class="d-flex flex-wrap justify-content-center gap-3 mb-3">
+                    <a href="https://wa.me/6283804038191?text=Hi! I found your Number from your Portofolio"
+                        target="_blank" class="text-white">
+                        <i class="bi bi-whatsapp"></i> Whatsapp
+                    </a>
+                    <a href="https://github.com/anggiesfnh" class="text-white">
+                        <i class="bi bi-github"></i> GitHub
+                    </a>
+                    <a href="mailto:anggiesfnh@gmail.com" class="text-white">
+                        <i class="bi bi-envelope-at"></i> Email
+                    </a>
+                </div>
+                <p>&copy; By Anggie. All Rights Reserved</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
